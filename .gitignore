@@ -1,0 +1,12 @@
+.DS_Store
+*.app/
+*.iconset/
+*.log
+*.zip
+*.dmg
+*.json
+*.command
+probes/
+.build/
+dist/
+.env*
